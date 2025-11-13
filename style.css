@@ -1,0 +1,224 @@
+.logo {
+  display: block;
+  font-weight: bold;
+  font-size: 32px;
+  color: #fff;
+  font-family: "Dancing Script", cursive;
+}
+
+.container1 {
+  background-image: url("https://themewagon.github.io/feane/images/hero-bg.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 100vh;
+  background-position: center center;
+  /* position: relative;
+  z-index: 1; */
+  color: #fff;
+  font-family: "Open Sans", sans-serif;
+}
+
+.header {
+  padding: 30px 0;
+}
+.list {
+  display: flex;
+  margin-left: 40px;
+}
+
+.item {
+  text-transform: uppercase;
+  padding: 5px 20px;
+  transition: 0.3s;
+  cursor: pointer;
+}
+.item:hover {
+  color: #ffbe33;
+}
+
+.order {
+  font-size: 16px;
+  padding: 10px 28px;
+  margin: 0 10px;
+  background-color: #ffbe33;
+  color: #ffffff;
+  border-radius: 45px;
+  transition: 0.3s;
+  border: none;
+  cursor: pointer;
+}
+.order:hover {
+  background-color: #e69c00;
+}
+
+.fa-solid {
+  font-size: 15px;
+  margin: 0 10px;
+}
+.icons {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.section {
+  padding: 45px 0 75px;
+  margin-top: 60px;
+}
+.header1 {
+  font-size: 3.5rem;
+  font-weight: bold;
+  margin-bottom: 15px;
+  font-family: "Dancing Script", cursive;
+}
+.text1 {
+  font-size: 14px;
+  margin-top: 0;
+  margin-bottom: 1rem;
+  font-family: "Open Sans", sans-serif;
+  line-height: 1.5;
+}
+.now {
+  padding: 12px 45px;
+  background-color: #ffbe33;
+  color: #ffffff;
+  border-radius: 45px;
+  -webkit-transition: all 0.3s;
+  transition: all 0.3s;
+  border: none;
+  margin-top: 10px;
+  font-size: 16px;
+}
+
+.menu {
+  margin-bottom: 0;
+  font-size: 2.5rem;
+  font-weight: bold;
+  font-family: "Dancing Script", cursive;
+  color: #0c0c0c;
+}
+
+.list2 {
+  display: flex;
+  margin: 45px 0 20px;
+  cursor: pointer;
+  margin-left: 80px;
+}
+
+.item2 {
+  padding: 7px 25px;
+  /* color: #0C0C0C; */
+  font-family: "Open Sans", sans-serif;
+}
+
+.all {
+  border-radius: 25px;
+  border: none;
+  background-color: #0c0c0c;
+  color: #fff;
+}
+
+.top {
+  background-color: #f1f2f3;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 215px;
+  border-radius: 0 0 0 45px;
+  margin: -1px;
+  padding: 25px;
+}
+
+.bottom {
+  padding: 25px;
+
+  color: #fff;
+}
+
+.image {
+  width: 160px;
+  height: 140px;
+}
+
+.box1 {
+  border-radius: 15px;
+  overflow: hidden;
+  background-color: #222831;
+}
+.title {
+  margin: 0 0 8px;
+  font-size: 20px;
+  font-family: "Open Sans", sans-serif;
+}
+.description {
+  font-size: 15px;
+  font-family: "Open Sans", sans-serif;
+  margin: 0 0 16px;
+}
+.price {
+  font-size: 16px;
+  margin: 10px 0 8px;
+  font-family: "Open Sans", sans-serif;
+}
+.icon2 {
+  z-index: 2;
+  color: white;
+  font-size: 18px;
+}
+.price-icon {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.border {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: #ffbe33;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  z-index: 1;
+}
+
+.view{
+    padding: 10px 55px;
+    background-color: #ffbe33;
+    color: #ffffff;
+    border-radius: 45px;
+    transition: 0.3s;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+
+
+}
+.view:hover {
+  background-color: #e69c00;
+}
+
+.eat{
+    width: 175px;
+    min-width: 175px;
+    height: 175px;
+    margin-right: 15px;
+    position: relative;
+    border-radius: 100%;
+    border: 5px solid #ffbe33;
+    overflow: hidden;
+}
+
+.box3{
+    display: flex;
+    align-items: center;
+    margin-top: 45px;
+    border-radius: 5px;
+    background-color: #222831;
+    color: #ffffff;
+}
+
+.col-lg-6 .box3 {
+  margin-right: 20px;
+}
+
